@@ -1,0 +1,49 @@
+# data (UCI redistribution; script re-downloads)
+data/
+
+# intermediate build artifacts and logs
+build/
+
+# empty scratch dir
+tables/
+
+# course assignment PDF (do not redistribute)
+Course_project.pdf
+docs/
+
+# Claude Code workspace
+.claude/
+
+# R session state
+.Rhistory
+.RData
+.Rapp.history
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# Python caches (anyone who runs a helper)
+__pycache__/
+*.pyc
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor noise
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# TeX auxiliaries (in case the PDF build leaks files here)
+*.aux
+*.log
+*.toc
+*.out
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
